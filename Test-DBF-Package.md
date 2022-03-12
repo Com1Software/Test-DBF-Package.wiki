@@ -4,3 +4,5 @@
 [.dbf Wikipedia](https://en.wikipedia.org/wiki/.dbf)
 
 [Dbase7 Structural layout ](https://www.dbase.com/Knowledgebase/INT/db7_file_fmt.htm)
+
+[dBase layout Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000325.shtml)
